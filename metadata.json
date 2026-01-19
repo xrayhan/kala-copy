@@ -1,0 +1,8 @@
+
+{
+  "name": "Kala Copy Version",
+  "description": "A high-fidelity real-time chat application inspired by Messenger, featuring Kala Copy AI created by Patwary sir.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
